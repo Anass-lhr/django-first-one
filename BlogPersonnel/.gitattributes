@@ -1,0 +1,15 @@
+
+*.py linguist-detectable=true
+*.py linguist-language=Python
+
+*.html linguist-language=HTML+Django
+
+static/* linguist-vendored
+staticfiles/* linguist-vendored
+media/* linguist-vendored
+node_modules/* linguist-vendored
+*.min.js linguist-vendored
+*.css linguist-vendored
+*.map linguist-vendored
+
+*/migrations/* linguist-vendored
